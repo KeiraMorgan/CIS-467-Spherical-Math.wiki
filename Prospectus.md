@@ -5,7 +5,8 @@
 
 Kevin Holkeboer - Kevin is a computer Science major. He is looking to pursue a career in software development with an eye toward game development or gamifying other domains. Kevin has some experience designing interactive systems using Unity and Pygame. He is proficient in Java, C/C++, and Python 
 
-Mark Bailey -  
+Mark Bailey -  Mark is a Computer Science major. I have been working as the main software designer for a local tool and die design company for the last 6 years. Mark has a lot of experience working in the environment of Siemens NX and .net.
+Mark proficient in python, C# C++, Visual Basic, and Java.
 
 Sam Isaacs -
 
@@ -13,7 +14,7 @@ Sam Isaacs -
 
 Kevin Holkeboer - Kevin has no experience with web development and is looking to expand his understanding of both frontend and backend development, Javascript, and Vue.js. His experience with designing user interfaces is limited and he would like to expand his understanding of good user experience designs. 
 
-Mark Bailey -  
+Mark Bailey - Mark also has very minimal experience with web development. Marks experience with interfaces is limited to .Net forms. 
 
 Sam Isaacs -
 
