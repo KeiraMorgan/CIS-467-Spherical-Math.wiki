@@ -26,10 +26,15 @@ The Spherical Easel project is an interactive tool designed to allow the explora
 
 ## Features/Backlog
 Continuous play function for sliders with different ending options
+
 Customizable tools panel
+
 Customizable shortcuts
+
 Export functionality for constructions with multiple supported file types
+
 Support for user entered LaTeX commands in labels
+
 Dynamic style changes based on changes to a construction 
 
 
