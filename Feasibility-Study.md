@@ -17,21 +17,21 @@ Mark Bailey
 
 [Overview](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#overview)
 
-[Languages](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#languages)
+[Languages](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#languages)
 
-[Framework/API](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#frameworkapi)
+[Framework/API](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#frameworkapi)
 
-[Code Repository](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#code-repository)
+[Code Repository](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#code-repository)
 
-[System Organization](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#system-organization)
+[System Organization](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#system-organization)
 
-[Development](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#development)
+[Development](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#development)
 
-[Requirements](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#requirements)
+[Requirements](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#requirements)
 
-[Division of Labor/Work Plan](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#division-of-laborwork-plan)
+[Division of Labor/Work Plan](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#division-of-laborwork-plan)
 
-[Deliverables/Sprint Plan](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#deliverablessprint-plan)
+[Deliverables/Sprint Plan](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#deliverablessprint-plan)
 
 # Overview
 The Spherical Easel project is a digital tool designed to allow a diverse group of users to explore spherical geometry. The application displays a 2D representation of a sphere to be used as the basis of a graphing area. A number of graphical tools are available, such as points, lines, and circles, to be placed onto the sphere. The primary goal of the project is to modify and improve these tools and improve the user experience. 
