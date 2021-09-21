@@ -87,7 +87,7 @@ Sam
   * Click and drag to rotate sphere.
 
 # Objects Tab
-* * Contains data and all the objects that have been created in your current session.**
+* * Contains data and all the objects that have been created in your current session.
 
 # Desired Features
 
