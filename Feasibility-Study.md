@@ -1,5 +1,7 @@
 # GVSU Spherical Easel
 
+![](https://www.gvsu.edu/cms4/asset/EE24AE20-9C2A-818B-AADA1C899F328A1B/markleft_2c_r[1554138164].jpg)
+
 Kevin Holkeboer
 
 Sam Isaacs 
