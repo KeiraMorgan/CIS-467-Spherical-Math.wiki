@@ -15,7 +15,7 @@ Mark Bailey
 
 # Table of Contents
 
-[Overview](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#overview)
+[Overview](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/#overview)
 
 [Languages](https://github.com/KevinHolkeboer/CIS-467-Spherical-Math/wiki/Feasibility-Study/_edit#languages)
 
