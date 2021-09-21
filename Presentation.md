@@ -1,10 +1,10 @@
 # [Spherical Easel](https://easelgeo.app/)
 
-Kevin
+Kevin Holkeboer
 
-Mark
+Mark Bailey
 
-Sam
+Sam Issacs
 
 # Basic Tools
 
