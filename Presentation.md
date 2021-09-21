@@ -37,7 +37,7 @@ Sam
   * Create the tangent line(s) to a selected non-straight one dimensional object and selected location.
 
 * **Perpendicular**
-* Create the perpendicular line(s) to a selected one-dimensional object and selected location.
+  * Create the perpendicular line(s) to a selected one-dimensional object and selected location.
 
 * **Point on Object**
   * Select a one dimensional object to add a point to.
