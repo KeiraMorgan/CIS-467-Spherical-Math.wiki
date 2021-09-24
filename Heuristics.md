@@ -12,3 +12,23 @@
 
 **Solution:** Leave the black and orange pane with the cancel X open indefinitely until the user 
               physically clicks it, or allow the user hit the "esc" key which also exits the current tool event.
+
+# 2. Midpoint Tool, 0 valid objects
+
+**Heuristic:** #3 User control and freedom
+
+**Severity:** 2
+
+**Problem:**  If the user activates the MIDPOINT tool,
+              and there are currently no Line Segment objects on the sphere,
+              the tool still activates as normal. Even though there aren't any objects,
+              that are valid to select for a MIDPOINT. To a new user this can cause confusion.
+
+**Solution:** 
+* If there are not any Line Segment objects on the current sphere, then disable the 
+             MIDPOINT tool from being selected. Still there, just greyed out or unclickable. 
+* Another solution
+             would be to when this scenario is in play and the user clicks the MIDPOINT tool, then instead of the normal
+             black and orange tool tip pane appearing, have it be a message stating: "There aren't any valid line segment objects."
+             This does not activate the MIDPOINT tool and the user does not enter the state of being in a tool.
+             
