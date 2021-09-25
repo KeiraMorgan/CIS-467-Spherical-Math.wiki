@@ -41,6 +41,12 @@
 ## Midpoint
 ## Angle Bisector
 ## Antipodal Point
+## Polar
+## Tangents
+## Perpendicular
+## Point on Object
+## Intersection Objects(s)
+
 
 
 
