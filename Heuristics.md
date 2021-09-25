@@ -32,7 +32,15 @@
              black and orange tool tip pane appearing, have it be a message stating: "There aren't any valid line segment objects."
              This does not activate the MIDPOINT tool and the user does not enter the state of being in a tool.
              
+# Basic Tools
+## Create Point
+## Create Line
+## Create Line Segment
+## Create Circle
+# Construction Tools
+## Midpoint
+## Angle Bisector
+## Antipodal Point
 
 
-Temp
 
