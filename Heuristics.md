@@ -39,12 +39,15 @@
 ## Create Circle
 # Construction Tools
 ## Midpoint
+There must be at least one LINE SEGMENT object or else this tool should not be available. 
 ## Angle Bisector
+Angle bisector is difficult to use. I haven't quit figured out how to use it.
 ## Antipodal Point
 ## Polar
 ## Tangents
 ## Perpendicular
 ## Point on Object
+Can only be available if there is at least one LINE SEGMENT, LINE, or CIRCLE object on the sphere
 ## Intersection Objects(s)
 
 
