@@ -1,3 +1,116 @@
+# 1. Midpoint
+**Heuristic:** #3 User control and freedom\
+**Severity:** 3\
+**Problem:** This button is clickable when there aren't any valid objects to click on the sphere to create this object.\
+**Solution:** This button should only be clickable if there is at least one LINE SEGMENT object on the sphere.
+
+# 2. Point Distance
+**Heuristic:** #3 User control and freedom\
+**Severity:** 3\
+**Problem:** This button is clickable when there aren't any valid objects to click on the sphere to create this object.\
+**Solution:** This button should only be clickable if there is at least two POINT objects on the sphere.
+
+# 3. Point on Object
+
+* Can only be available if there is at least one LINE SEGMENT, LINE, or CIRCLE object on the sphere
+**Heuristic:** #3 User control and freedom\
+**Severity:** 3\
+**Problem:** This button is clickable when there aren't any valid objects to click on the sphere to create this object.\\
+**Solution:** This button should only be clickable 
+
+
+
+# 1. Template
+**Heuristic:**\
+#1 Visibility of system status\
+#2 Match between the system and the real world\
+#3 User control and freedom\
+#4 Consistency and standards\
+#5 Error prevention\
+#6 Recognition rather than recall\
+#7 Flexibility and efficiency of use\
+#8 Aesthetic and minimalist design\
+#9 Helps users recognize, diagnose, and recover from errors\
+#10 Help and documentation\
+**Severity:** __\
+**Problem:** __\
+**Solution:** __
+
+
+
+# 1. Template
+**Heuristic:**\
+#1 Visibility of system status\
+#2 Match between the system and the real world\
+#3 User control and freedom\
+#4 Consistency and standards\
+#5 Error prevention\
+#6 Recognition rather than recall\
+#7 Flexibility and efficiency of use\
+#8 Aesthetic and minimalist design\
+#9 Helps users recognize, diagnose, and recover from errors\
+#10 Help and documentation\
+**Severity:** __\
+**Problem:** __\
+**Solution:** __
+
+
+
+# 1. Template
+**Heuristic:**\
+#1 Visibility of system status\
+#2 Match between the system and the real world\
+#3 User control and freedom\
+#4 Consistency and standards\
+#5 Error prevention\
+#6 Recognition rather than recall\
+#7 Flexibility and efficiency of use\
+#8 Aesthetic and minimalist design\
+#9 Helps users recognize, diagnose, and recover from errors\
+#10 Help and documentation\
+**Severity:** __\
+**Problem:** __\
+**Solution:** __
+
+
+
+# 1. Template
+**Heuristic:**\
+#1 Visibility of system status\
+#2 Match between the system and the real world\
+#3 User control and freedom\
+#4 Consistency and standards\
+#5 Error prevention\
+#6 Recognition rather than recall\
+#7 Flexibility and efficiency of use\
+#8 Aesthetic and minimalist design\
+#9 Helps users recognize, diagnose, and recover from errors\
+#10 Help and documentation\
+**Severity:** __\
+**Problem:** __\
+**Solution:** __
+
+
+
+# 1. Template
+**Heuristic:**\
+#1 Visibility of system status\
+#2 Match between the system and the real world\
+#3 User control and freedom\
+#4 Consistency and standards\
+#5 Error prevention\
+#6 Recognition rather than recall\
+#7 Flexibility and efficiency of use\
+#8 Aesthetic and minimalist design\
+#9 Helps users recognize, diagnose, and recover from errors\
+#10 Help and documentation\
+**Severity:** __\
+**Problem:** __\
+**Solution:** __
+
+
+
+
 # 1. Exiting out of Tools
 
 **Heuristic:** #3 User control and freedom
@@ -38,17 +151,23 @@
 ## Create Line Segment
 ## Create Circle
 # Construction Tools
-## Midpoint
-There must be at least one LINE SEGMENT object or else this tool should not be available. 
+
 ## Angle Bisector
-Angle bisector is difficult to use. I haven't quit figured out how to use it.
+* There must be at least one MEASURE_ANGLE object on the sphere.
 ## Antipodal Point
 ## Polar
 ## Tangents
 ## Perpendicular
-## Point on Object
-Can only be available if there is at least one LINE SEGMENT, LINE, or CIRCLE object on the sphere
+
 ## Intersection Objects(s)
+# Measurement Tools
+## Line Segment Length
+* Should only be available if there is at least one LINE SEGMENT object on the sphere.
+
+## Measure Angle
+## Coordinates
+## Measure Triangle
+## Measure Polygon
 
 
 
