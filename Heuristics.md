@@ -16,25 +16,16 @@
 **Heuristic:** #3 User control and freedom\
 **Severity:** 3\
 **Problem:** This button is clickable when there aren't any valid objects to click on the sphere to create this object.\\
-**Solution:** This button should only be clickable 
+**Solution:** This button should only be clickable if there is at least one LINE SEGMENT, LINE, or CIRCLE object on the sphere.
 
-
+Line Segment Length
+* Should only be available if there is at least one LINE SEGMENT object on the sphere.
 
 # 1. Template
-**Heuristic:**\
-#1 Visibility of system status\
-#2 Match between the system and the real world\
-#3 User control and freedom\
-#4 Consistency and standards\
-#5 Error prevention\
-#6 Recognition rather than recall\
-#7 Flexibility and efficiency of use\
-#8 Aesthetic and minimalist design\
-#9 Helps users recognize, diagnose, and recover from errors\
-#10 Help and documentation\
-**Severity:** __\
+**Heuristic:** #3 User control and freedom\
+**Severity:** 3\
 **Problem:** __\
-**Solution:** __
+**Solution:** This button should only be clickable if 
 
 
 
@@ -161,8 +152,7 @@
 
 ## Intersection Objects(s)
 # Measurement Tools
-## Line Segment Length
-* Should only be available if there is at least one LINE SEGMENT object on the sphere.
+##
 
 ## Measure Angle
 ## Coordinates
