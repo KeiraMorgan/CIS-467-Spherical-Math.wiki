@@ -28,7 +28,16 @@ The main problem Kevin had was trying to figure out where in the repo the files 
 Like Kevin, Sam also had problems locating the files that were needed for our sprint goal. However like Kevin, once they were located Kevin was immediately able get to work on the goals.
 
 ## Projected Progress
-The team for the most part worked really well together. Even though Sam is a full time student, Kevin works a full time third shift job, and Mark works a normal 9-5 fulltime job, the team has been able to communicate and work together successfully. 
+The team for the most part worked really well together. Even though Sam is a full time student, Kevin works a full time third shift job, and Mark works a normal 9-5 fulltime job, the team has been able to communicate and work together successfully. We were a little slow to start the project because it took us some time to learn how the app worked.
+
+Since we now have a good understanding of how the app works, we expect the velocity of our goals and tasks to be even better in the upcoming sprint.
+
+Mark was able to balance his full time job with class, team meetings, and meetings with our sponsoring professors. He believes that we should do even better in the second sprint, because he won't spend half of the time spent on the sprint just learning about the app.
+
+Like Mark, Kevin was able to balance his full time third shift job, leaving work and immediately go and attend team meetings, and sponsor meetings. 
+
+Sam did an all right job balancing school and the team project. He was able to attend most team meetings.
+
 
 ## Update of Burndown Chart
 
