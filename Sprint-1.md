@@ -12,7 +12,10 @@ The teams first sprint was to create a Play, Stop, and playback drop down menu f
 **Kevins** goal, was to create the drop down menu and populate with it with End, Loop, and Reflection. When the user selects End, the slider stops when the slider increments to the max step value. When the user selects Loop, the slider goes back to the min step value and starts over when the slider increments to the max step value and continues playing until the stop button is clicked. When the user selects Reflection, the slider goes backwards when the slider hits the max increment. And as well, when the slider decrements to the min step value, the slider then reverses and starts incrementing up.
 
 ## Progress Reflection
+Mark is overall really enjoying the project. He doesn't have much experience with web development, but has learned a lot just in the last few weeks working on this project. Fortunately he does have experience using NPM and YARN. That made things much easier to get this project up and running.
 
+
+ 
 ## Problems Encountered
 
 ## Projected Progress
@@ -20,5 +23,8 @@ The teams first sprint was to create a Play, Stop, and playback drop down menu f
 ## Update of Burndown Chart
 
 ## Teamwork Reflections
+As far as teamwork goes, we all started off a little slow at the beginning part of the project. It took us some time to meet with our sponsoring professors which occurred probably a week and a half after our first class. Therefore it took us some time to get up to speed with what our sponsors wanted.
+
+Kevin doesn't have a lot of experience using github and git. So it took him some time to get up to speed with it. After a couple of tutorials and meetings with our partners Kevin now has a proper understanding of how commits, branches, and repos work.
 
 ## Conclusion
