@@ -67,38 +67,12 @@ again and then click the orange X as it reappears again for a few seconds.\
 **Problem:** When a MEASUREMENT object is created using the "Create" button in the "SLIDER" drop down, there is no delete button, and therefore no way to delete it.\
 **Solution:** Add a delete button to the MEASUREMENT object.
 
-# 10. Intersection Points
+# 10. Delete
 **Heuristic:**\
-#1 Visibility of system status\
-#2 Match between the system and the real world\
 #3 User control and freedom\
-#4 Consistency and standards\
-#5 Error prevention\
-#6 Recognition rather than recall\
-#7 Flexibility and efficiency of use\
-#8 Aesthetic and minimalist design\
-#9 Helps users recognize, diagnose, and recover from errors\
-#10 Help and documentation\
-**Severity:** __\
-**Problem:** __\
-**Solution:** __
-
-# 1. Template
-**Heuristic:**\
-#1 Visibility of system status\
-#2 Match between the system and the real world\
-#3 User control and freedom\
-#4 Consistency and standards\
-#5 Error prevention\
-#6 Recognition rather than recall\
-#7 Flexibility and efficiency of use\
-#8 Aesthetic and minimalist design\
-#9 Helps users recognize, diagnose, and recover from errors\
-#10 Help and documentation\
-**Severity:** __\
-**Problem:** __\
-**Solution:** __
-
+**Severity:** 3\
+**Problem:** When there aren't any objects on the sphere the DELETE button is still available to click.\
+**Solution:** Make the DELETE button unclickable if there aren't any valid objects on the sphere.
 
 
 
