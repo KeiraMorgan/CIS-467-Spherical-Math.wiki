@@ -12,9 +12,11 @@ The teams first sprint was to create a Play, Stop, and playback drop down menu f
 **Kevins** goal, was to create the drop down menu and populate with it with End, Loop, and Reflection. When the user selects End, the slider stops when the slider increments to the max step value. When the user selects Loop, the slider goes back to the min step value and starts over when the slider increments to the max step value and continues playing until the stop button is clicked. When the user selects Reflection, the slider goes backwards when the slider hits the max increment. And as well, when the slider decrements to the min step value, the slider then reverses and starts incrementing up.
 
 ## Progress Reflection
-Mark is overall really enjoying the project. He doesn't have much experience with web development, but has learned a lot just in the last few weeks working on this project. Fortunately he does have experience using NPM and YARN. That made things much easier to get this project up and running.
+Mark is overall really enjoying the project. He doesn't have much experience with web development, but has learned a lot just in the last few weeks working on this project. Fortunately he does have experience using NPM and YARN. That made things much easier to get this project up and running. Mark does think the team needs to get together more often. Ideas come out much easier when the three of us our together in the same room.
 
+Kevin also is overall enjoying the project. Like Mark he also doesn't have much experience with web development. He believes the team is working well together. Since Kevin works third shift, he does take a little time to respond, but works really well with the team.
 
+Sam is enjoying the project. Fortunately Sam does have some experience with Web Development and was very helpful to Mark and Kevin in the beginning stages of the project. He was able to help the team understand and learn the Repo structure. 
  
 ## Problems Encountered
 As far as major problems, the team didn't have any. Since we were given an already working app and working with our Professor Sponsors, we were able to compile, build, and deploy a working version of the app immediately from day 1. This made things very easy from the get go to be able to immediately start exploring the repo and figuring out how it works.
