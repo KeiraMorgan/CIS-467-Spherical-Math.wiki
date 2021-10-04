@@ -23,8 +23,12 @@ Mark is overall really enjoying the project. He doesn't have much experience wit
 ## Update of Burndown Chart
 
 ## Teamwork Reflections
-As far as teamwork goes, we all started off a little slow at the beginning part of the project. It took us some time to meet with our sponsoring professors which occurred probably a week and a half after our first class. Therefore it took us some time to get up to speed with what our sponsors wanted.
+As far as teamwork goes, we all started off a little slow at the beginning part of the project. It took us some time to meet with our sponsoring professors which occurred probably a week and a half after our first class. Therefore it took us some time to get up to speed with what our sponsors wanted. For future sprints, our team need sot get together more than once a week. Our productivity and breakthroughs seem to coincide directly with our group meetings.
 
 Kevin doesn't have a lot of experience using github and git. So it took him some time to get up to speed with it. After a couple of tutorials and meetings with our partners Kevin now has a proper understanding of how commits, branches, and repos work.
+
+Mark has a good working understanding of how to use git and github. Overall the team communication is good, but could be better. We do have a mild schedule issue, because one of our team members does work a third shift job, so sometimes responses can take a little time. 
+
+Sam has worked with git in the past, but has never used github. Like Kevin after a few tutorials he been able to get up to speed with it. Overall he thinks the team is communicating very well.
 
 ## Conclusion
