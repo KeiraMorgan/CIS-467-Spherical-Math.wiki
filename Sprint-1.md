@@ -13,10 +13,13 @@ The teams first sprint was to create a Play, Stop, and playback drop down menu f
 
 ## Progress Reflection
 Mark is overall really enjoying the project. He doesn't have much experience with web development, but has learned a lot just in the last few weeks working on this project. Fortunately he does have experience using NPM and YARN. That made things much easier to get this project up and running.
-
-
  
 ## Problems Encountered
+As far as major problems, the team didn't have any. Since we were given an already working app and working with our Professor Sponsors, we were able to compile, build, and deploy a working version of the app immediately from day 1. This made things very easy from the get go to be able to immediately start exploring the repo and figuring out how it works.
+
+Mark, the only problem mark had was he did not have the most updated version of YARN. So after a updating to the current version, he was immediately able to build and run the app.
+
+The main problem Kevin had was trying to figure out where in the repo the files pertaining to sprint goals we had were actually located. Once the specific files were found it was very easy to start working on the sprint goals.
 
 ## Projected Progress
 
