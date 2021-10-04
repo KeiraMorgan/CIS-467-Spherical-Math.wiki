@@ -2,6 +2,8 @@
 
 Prepared By: Kevin Holkeboer, Mark Bailey, and Sam Issacs
 
+Our Sprint 1 Branch is titled: Slider
+
 ## Intended Progress
 The teams first sprint was to create a Play, Stop, and playback drop down menu for each Measurement item created in the Slider drop down from the Objects tab.
 
