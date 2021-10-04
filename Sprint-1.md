@@ -28,6 +28,7 @@ The main problem Kevin had was trying to figure out where in the repo the files 
 Like Kevin, Sam also had problems locating the files that were needed for our sprint goal. However like Kevin, once they were located Kevin was immediately able get to work on the goals.
 
 ## Projected Progress
+The team for the most part worked really well together. Even though Sam is a full time student, Kevin works a full time third shift job, and Mark works a normal 9-5 fulltime job, the team has been able to communicate and work together successfully. 
 
 ## Update of Burndown Chart
 
