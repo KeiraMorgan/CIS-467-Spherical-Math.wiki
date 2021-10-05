@@ -42,6 +42,7 @@ Sam did an all right job balancing school and the team project. He was able to a
 
 
 ## Update of Burndown Chart
+![](https://user-images.githubusercontent.com/37454698/135944442-0d88f6ac-e90a-478d-bfcb-6bdb79f0a683.png)
 
 ## Teamwork Reflections
 As far as teamwork goes, we all started off a little slow at the beginning part of the project. It took us some time to meet with our sponsoring professors which occurred probably a week and a half after our first class. Therefore it took us some time to get up to speed with what our sponsors wanted. For future sprints, our team need sot get together more than once a week. Our productivity and breakthroughs seem to coincide directly with our group meetings.
