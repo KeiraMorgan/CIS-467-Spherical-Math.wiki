@@ -75,4 +75,18 @@ again and then click the orange X as it reappears again for a few seconds.\
 **Solution:** Make the DELETE button unclickable if there aren't any valid objects on the sphere.
 
 
-
+problem 	location	heuristic	severity	solution
+A slider can't be deleted	Objects -> Slider	User Control and freedom	3	Add ability to delete sliders
+There is no scoll bar in the obects tab which forces the user to minimize tools at the top to see the bottom	Objects -> Slider	Consistancy and Standards	2	Add scoll bar
+Opening either docs (the question mark) or settings discards unsaved changes	Header	User control and freedom	4	Automatically stash unsaved changes and reload them after returning to the main display
+It's not clear how to return to the main display after opening the docs or settings page	Docs and settings pages	User control and freedom	3	Add a back or exit button
+Resetting the sphere can't be undone	Sphere display	User control and freedom	3	Include resetting the sphere in the undo list
+It is somewhat difficult to see which tool is selected	Tool panel	Visibility of system status	1	Change the tool highlight to make it more visible
+The snackbar tips disappear too quickly to read	Clicking on a tool	Help and documentation	1	Increase the time the tips are displayed
+Switching between tools quickly can cause an error and the new tool is not selected	Tool panel	Error prevention	2	???
+The size of the box that displays the sphere isn't adjustable	Sphere display	Consistency and standards	1	Allow the user to adjust the size of the sphere display 
+Attempting to laod a construction, results in an invalid command format error.	Saved Constructions	Error prevention	5	Fix invalid command
+There doesn;t appear to be a way to save a construction dispite there being a saved construction menu	Saved Constructions	Consistency and standards	3	Add ability to save constructions
+The menu button (three horizontal lines in the upper left corner) doesn't do anything	Header	Consistency and standards	4	Add functions to the menu or remove the button
+There is no explaination of what an expression is or how to use that tool	Objects -> Expression	Help and documentation	3	Add tooltips and examples to show intended function
+There are no common keyboard shortcuts like ctlr-z for undo 	Everywhere	Consistency and standards	1	Add keyboard shortcuts
